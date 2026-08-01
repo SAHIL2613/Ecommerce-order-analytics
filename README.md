@@ -198,20 +198,6 @@ Python test functions were created to validate common data issues.
 
 ---
 
-# How to Run the Project
-
-## Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-## Generate Data
-
-```bash
-python data_generator.py
-```
-
 ## Clean Data
 
 ```bash
