@@ -1,0 +1,8 @@
+========== DATA QUALITY REPORT ==========
+
+Missing Customer IDs Fixed : 29
+Products Cleaned : 500
+Invalid Emails Found : 5
+Invalid Order References : 0
+
+=========================================
